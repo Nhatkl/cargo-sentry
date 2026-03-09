@@ -1,0 +1,20 @@
+[package]
+name = "cargo-sentry"
+version = "0.1.0"
+description = "Framework de análisis de supply chain para Solana"
+authors = ["Tu Nombre <tu.email@ejemplo.com>"]
+edition = "2021"
+
+[workspace]
+members = [
+    "programs/*"
+]
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+
+[dependencies]
+anchor-lang = "0.29.0"
+anchor-spl = "0.29.0"

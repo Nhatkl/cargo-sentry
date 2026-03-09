@@ -1,0 +1,12 @@
+[programs.devnet]
+cargo_sentry = "CoEMfjQvS7m2XovVe9Bctp3fA8yEgDyZCMS3BQoMqyqF"
+
+[registry]
+url = "https://anchor.projectserum.com"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
